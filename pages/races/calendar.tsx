@@ -3,21 +3,50 @@ import { useState, useEffect } from "react";
 
 // 🏃🏻‍♂️, 🚴🏻‍♂️, 🔱
 
-const upcomingRaces = [
+type UpcomingRace = {
+  type: string;
+  name: string;
+  date: string;
+  city: string;
+  country: string;
+};
+
+const upcomingRaces: UpcomingRace[] = [
   {
     type: "🏃🏻‍♂️",
-    name: "Halong Bay Heritage (Half) Marathon",
-    date: "2026-11-22",
-    city: "Ha Long",
-    country: "🇻🇳",
+    name: "Kbelská 10",
+    date: "2027-03-06",
+    city: "Prague",
+    country: "🇨🇿",
   },
-  // {
-  //   type: "🏃🏻‍♂️",
-  //   name: "Milano Marathon",
-  //   date: "2027-04-04",
-  //   city: "Milano",
-  //   country: "🇮🇹",
-  // },
+  {
+    type: "🏃🏻‍♂️",
+    name: "Milano Marathon",
+    date: "2027-04-04",
+    city: "Milano",
+    country: "🇮🇹",
+  },
+  {
+    type: "🚴🏻‍♂️",
+    name: "Liège-Bastogne-Liège Challenge",
+    date: "2027-04-24",
+    city: "Liège",
+    country: "🇧🇪",
+  },
+  {
+    type: "🔱",
+    name: "IRONMAN Kalmar",
+    date: "2027-08-21",
+    city: "Kalmar",
+    country: "🇸🇪",
+  },
+  {
+    type: "🏃🏻‍♂️",
+    name: "Běchovice-Praha",
+    date: "2027-09-26",
+    city: "Prague",
+    country: "🇨🇿",
+  },
   // Add more races as needed
 ];
 
@@ -65,6 +94,10 @@ export default function Projects() {
 
       <div className="flex flex-col items-center mt-10 space-y-6">
         <h1 className="text-3xl font-bold mb-2">Upcoming Races</h1>
+
+        {upcomingRaces.length === 0 && (
+          <p className="text-gray-500">No races planned right now.</p>
+        )}
 
         <ul className="w-full max-w-md md:max-w-xl space-y-4">
           {upcomingRaces.map((race) => (
