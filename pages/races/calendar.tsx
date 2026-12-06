@@ -21,6 +21,13 @@ const upcomingRaces: UpcomingRace[] = [
   },
   {
     type: "🏃🏻‍♂️",
+    name: "Běhej lesy Divoká Šárka",
+    date: "2027-03-20",
+    city: "Prague",
+    country: "🇨🇿",
+  },
+  {
+    type: "🏃🏻‍♂️",
     name: "Milano Marathon",
     date: "2027-04-04",
     city: "Milano",
@@ -32,6 +39,13 @@ const upcomingRaces: UpcomingRace[] = [
     date: "2027-04-24",
     city: "Liège",
     country: "🇧🇪",
+  },
+  {
+    type: "🔱",
+    name: "Triatlon Most",
+    date: "2027-07-18",
+    city: "Most",
+    country: "🇨🇿",
   },
   {
     type: "🔱",
